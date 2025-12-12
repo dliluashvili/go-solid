@@ -38,5 +38,5 @@ func RunSRP() {
 
 	repo.Save(product)
 	alert.Notify(product)
-	fmt.Println(formatter.Format(product))
+	formatter.Format(product)
 }
